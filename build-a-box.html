@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a box — YH Bakery</title>
+<meta name="description" content="Build your own box of 4, 6 or 9 brownies. Pick flavors, fill the slots or hit Surprise me.">
+<meta name="theme-color" content="#f5f3f0">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Geist:wght@300..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="box">
+<div id="site-header-slot"></div>
+<main id="main">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Build a box</span><h1 class="h1" style="font-size:clamp(2.4rem,5vw,4rem)">Fill the box. Keep the corners.</h1>
+<p class="lede">Six brownies, baked in small pans every morning. Choose a size, then fill every slot.</p></div></section>
+<section class="section-sm" style="padding-top:8px"><div class="container box-layout" id="box-app">
+  <div>
+    <h2 class="h3" style="margin-bottom:14px">1. Choose your box</h2>
+    <div class="size-row" id="box-sizes"></div>
+    <div class="box-tools"><h2 class="h3">2. Pick your flavors</h2><div class="chips" id="box-filters" aria-label="Filter flavors"></div></div>
+    <div class="flavor-grid" id="box-flavors"></div>
+    <p class="small" style="margin-top:24px">Our home kitchen handles peanuts and tree nuts.</p>
+  </div>
+  <aside class="box-panel" aria-label="Your box">
+    <div class="box-panel-head"><h2 class="h3">Your box</h2><span class="box-count" id="box-count" aria-live="polite">0/6</span></div>
+    <p class="small" id="box-pick">Pick 6 brownies.</p>
+    <div class="slots slots-6" id="box-slots"></div>
+    <div class="box-actions" style="margin-bottom:16px"><button type="button" class="btn btn-ghost btn-sm" id="box-surprise">Surprise me</button><button type="button" class="link-btn" id="box-clear" hidden>Clear box</button></div>
+    <div id="box-note-wrap" hidden class="field"><label class="label" for="box-note">Handwritten gift note <small>(free with a box of nine)</small></label><textarea id="box-note" rows="2" maxlength="140" placeholder="Happy birthday!"></textarea></div>
+    <div class="box-total-row"><span>Total</span><span class="box-total" id="box-total">0 DA</span></div>
+    <p class="box-save" id="box-save"></p>
+    <button type="button" class="btn btn-primary btn-block" id="box-add" disabled>Add to bag</button>
+  </aside>
+</div></section>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/box-builder.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catering — YH Bakery</title>
+<meta name="description" content="Catering packages from YH Bakery: Office Box, Party Spread and Celebration Table. Request a quote.">
+<meta name="theme-color" content="#f5f3f0">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Geist:wght@300..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="catering">
+<div id="site-header-slot"></div>
+<main id="main">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Catering</span><h1 class="h1" style="font-size:clamp(2.4rem,5.4vw,4.4rem)">Feed the whole room.</h1>
+<p class="lede">Halved brownies, labeled for allergies, delivered on time. For office meetings, Eid gatherings and 120-guest weddings.</p></div></section>
+<section class="section-sm" style="padding-top:8px"><div class="container">
+  <div class="pkg-grid" id="pkg-grid" role="radiogroup" aria-label="Catering packages"></div>
+  <div class="quick-banner reveal"><div><h3>Need it this week?</h3><p>Add The Party Spread to your bag at 12,500 DA with our house flavor mix.</p></div><button type="button" class="btn btn-primary" id="quick-party">Add The Party Spread</button></div>
+</div></section>
+<section class="section section-muted"><div class="container form-split">
+  <div><span class="eyebrow">Request a quote</span><h2 class="h2">Tell us about your event.</h2>
+  <ul class="steps-list"><li><span class="n">1</span><span>Send the form with your date and guest count.</span></li><li><span class="n">2</span><span>A coordinator sends your quote within one business day.</span></li><li><span class="n">3</span><span>We need 48 hours&rsquo; notice for every catering order.</span></li></ul></div>
+  <div class="form-card" id="catering-form-wrap"><form id="catering-form" novalidate><div class="form-grid">
+    <div class="field"><label class="label" for="c-name">Name</label><input id="c-name" name="name" autocomplete="name"><p class="err" data-err="name"></p></div>
+    <div class="field"><label class="label" for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"><p class="err" data-err="email"></p></div>
+    <div class="field"><label class="label" for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"><p class="err" data-err="phone"></p></div>
+    <div class="field"><label class="label" for="c-date">Event date</label><input id="c-date" name="date" type="date"><p class="err" data-err="date"></p></div>
+    <div class="field"><label class="label" for="c-guests">Guests</label><input id="c-guests" name="guests" type="number" min="1" max="500" inputmode="numeric"><p class="err" data-err="guests"></p></div>
+    <div class="field"><label class="label" for="c-package">Package</label><input id="c-package" name="package" readonly><p class="hint">Choose a package above.</p></div>
+    <div class="field full"><label class="label" for="c-notes">Anything else? <small>(optional)</small></label><textarea id="c-notes" name="notes" rows="3"></textarea></div>
+  </div><button class="btn btn-primary" type="submit">Request a quote</button></form></div>
+</div></section>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>

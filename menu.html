@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — YH Bakery</title>
+<meta name="description" content="Browse brownies, cookies, cakes, drinks and desserts from YH Bakery. Filter by category, search, or show nut-free items only.">
+<meta name="theme-color" content="#f5f3f0">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Geist:wght@300..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+<div id="site-header-slot"></div>
+<main id="main">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">The menu</span><h1 class="h1" style="font-size:clamp(2.4rem,5vw,4rem)">Everything we bake.</h1>
+<p class="lede">Baked this morning, in small batches. Prices in Algerian dinars (DA).</p></div></section>
+<section class="section-sm" style="padding-top:8px"><div class="container">
+  <div class="menu-bar">
+    <div class="chips" id="menu-tabs" role="tablist" aria-label="Categories"></div>
+    <div class="menu-tools">
+      <div class="search-field"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="menu-search">Search the menu</label><input id="menu-search" type="search" placeholder="Search the menu" autocomplete="off"></div>
+      <label class="toggle"><input type="checkbox" id="nut-free"><span class="track"></span>Nut-free only</label>
+      <label class="sr-only" for="menu-sort">Sort</label>
+      <select id="menu-sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name</option></select>
+    </div>
+  </div>
+  <p class="result-count" id="menu-count" aria-live="polite">15 items</p>
+  <div class="grid grid-4" id="menu-grid"></div>
+  <p class="small" style="margin-top:32px">Our home kitchen handles peanuts and tree nuts. &ldquo;Nut-free&rdquo; means no nuts in the recipe, not that the kitchen is nut-free.</p>
+</div></section>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

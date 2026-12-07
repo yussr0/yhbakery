@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account & rewards — YH Bakery</title>
+<meta name="description" content="Log in or sign up, track Crumbs rewards stamps, buy gift cards and see recent orders.">
+<meta name="theme-color" content="#f5f3f0">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Geist:wght@300..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="account">
+<div id="site-header-slot"></div>
+<main id="main">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Account &amp; rewards</span><h1 class="h1" style="font-size:clamp(2.4rem,5.4vw,4.4rem)">Your corner.</h1></div></section>
+<section class="section-sm" style="padding-top:8px"><div class="container account-grid">
+  <div class="panel"><div id="auth-box"></div></div>
+  <div class="panel"><h2>Crumbs rewards</h2><p class="stamp-text" id="stamp-text">0 of 10 stamps</p><div class="stamp-dots" id="stamp-dots"></div><p style="margin-top:12px">One stamp per order. Ten stamps and your next box is free.</p></div>
+  <div class="panel" id="gift-cards"><h2>Gift cards</h2><p>Delivered by email instantly. Never expires, works for pickup, delivery and catering.</p>
+    <div class="size-row" id="gift-amounts" style="margin-bottom:20px"></div>
+    <div class="field"><label class="label" for="gift-email">Recipient email</label><input id="gift-email" type="email" autocomplete="off"><p class="err" id="gift-err"></p></div>
+    <button type="button" class="btn btn-primary" id="gift-add">Add 5,000 DA card to bag</button></div>
+  <div class="panel"><h2>Recent orders</h2><ul id="orders-list"></ul></div>
+</div></section>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>

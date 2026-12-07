@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — YH Bakery</title>
+<meta name="description" content="Get in touch with YH Bakery: call, email, Instagram, or send us a message.">
+<meta name="theme-color" content="#f5f3f0">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Geist:wght@300..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header-slot"></div>
+<main id="main">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Contact</span><h1 class="h1" style="font-size:clamp(2.4rem,5.4vw,4.4rem)">Say hello.</h1></div></section>
+<section class="section-sm" style="padding-top:8px"><div class="container form-split">
+  <div><p class="lede">Missing a brownie? Planning an office party? Wondering what&rsquo;s in the raspberry swirl? A real person reads every message.</p>
+  <ul class="contact-list">
+    <li><div><strong>Call or WhatsApp</strong><a href="tel:+213555123456">0555 12 34 56</a></div></li>
+    <li><div><strong>Email</strong><a href="mailto:hello@yhbakery.dz">hello@yhbakery.dz</a></div></li>
+    <li><div><strong>Instagram</strong><a href="https://instagram.com" target="_blank" rel="noopener">@yhbakery</a></div></li>
+    <li><div><strong>Support hours</strong><span>Saturday to Thursday, 09:00 to 19:00.<br><small class="small">For same-day order issues, calling is fastest.</small></span></div></li>
+  </ul></div>
+  <div class="form-card" id="contact-form-wrap"><form id="contact-form" novalidate><div class="form-grid">
+    <div class="field"><label class="label" for="k-name">Name</label><input id="k-name" name="name" autocomplete="name"><p class="err" data-err="name"></p></div>
+    <div class="field"><label class="label" for="k-email">Email</label><input id="k-email" name="email" type="email" autocomplete="email"><p class="err" data-err="email"></p></div>
+    <div class="field"><label class="label" for="c-topic">What&rsquo;s it about? *</label><select id="c-topic" name="topic"></select><p class="err" data-err="topic"></p></div>
+    <div class="field"><label class="label" for="k-phone">Phone <small>(optional)</small></label><input id="k-phone" name="phone" type="tel" autocomplete="tel"><p class="err" data-err="phone"></p></div>
+    <div class="field full"><label class="label" for="k-msg">Message</label><textarea id="k-msg" name="message" rows="5"></textarea><p class="err" data-err="message"></p></div>
+  </div><button class="btn btn-primary" type="submit">Send message</button></form></div>
+</div></section>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>
